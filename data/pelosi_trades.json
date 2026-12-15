@@ -2361,5 +2361,22 @@
   "shares": null,
   "options": false,
   "detail": "Cash proceeds from warner bros discovery merger with paramount skydance."
+ },
+ {
+  "doc": "20037991",
+  "filed": "2026-12-11",
+  "owner": "SP",
+  "asset": "1635 CHESTNUT STREET",
+  "ticker": null,
+  "kind": "OT",
+  "type": "P",
+  "partial": false,
+  "traded": "2026-11-16",
+  "notified": "2026-11-16",
+  "amount_lo": 1000001,
+  "amount_hi": 5000000,
+  "shares": null,
+  "options": false,
+  "detail": "Purchase of residential investment condominium."
  }
 ]
